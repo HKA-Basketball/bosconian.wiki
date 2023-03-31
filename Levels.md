@@ -59,19 +59,19 @@ Bases are clustered in the center of the map.
 
 ### Level 9
 Bases: 8
-The bases form an X-shape.
+Bases form an X-shape.
 
 ![bosconian_level_9](https://user-images.githubusercontent.com/36378780/229191274-f826b32b-073f-412e-926e-99cbf0346466.png)
 
 ### Level 10
 Bases: 8
-The bases form an Y-shape.
+Bases form an Y-shape.
 
 ![bosconian_level_10](https://user-images.githubusercontent.com/36378780/229191285-0a24a2e0-2670-4e10-a165-d5aaa2e4f6bb.png)
 
 ### Level 11
 Bases: 8
-The bases form an Z-shape.
+Bases form an Z-shape.
 
 ![bosconian_level_11](https://user-images.githubusercontent.com/36378780/229191295-3b3b7e52-1c4a-4dbd-b0b2-d3d0c2db3108.png)
 
@@ -89,6 +89,6 @@ Bases: 8
 
 ### Level 14
 Bases: 8
-The bases form an ?-shape.
+Bases form an ?-shape.
 
 ![bosconian_level_14](https://user-images.githubusercontent.com/36378780/229191349-0ad24227-a3b4-44d5-9395-9bb14d472c36.png)
