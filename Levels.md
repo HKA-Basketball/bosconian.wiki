@@ -13,17 +13,23 @@ The only pre-determined objects on each map are the player's spawn point and the
 Bases: 3
 Bases form a triangle.
 
+Player spawn: The player spawns at the bottom center under the triangle.
+
 ![bosconian_level_1](https://user-images.githubusercontent.com/36378780/229190757-c2c661a4-71c7-4d8e-8782-0663dddf94b6.png)
 
 ### Level 2
 Bases: 4
 Bases form two pairs.
 
+Player spawn: The player spawns in the center of the map between the two pairs.
+
 ![bosconian_level_2](https://user-images.githubusercontent.com/36378780/229191155-10690a87-4c28-4854-be04-fb074008e115.png)
 
 ### Level 3
 Bases: 8
 Bases form a small circle.
+
+Player spawn: The player will spawn inside the circle in the center of the map.
 
 ![bosconian_level_3](https://user-images.githubusercontent.com/36378780/229191191-39ab39ce-de58-40a9-89e9-88b4aed3f764.png)
 
