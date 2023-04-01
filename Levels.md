@@ -8,7 +8,7 @@ and round 24 will be level 4 for the fourth time.
 
 The only pre-determined objects on each map are the player's spawn point and the bases. 
 
-There are only two spawn locations for the player.
+There are only two spawn locations for the player:
 1. At the center of the map
 2. At the bottom center of the map
 
