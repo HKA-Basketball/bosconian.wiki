@@ -6,6 +6,8 @@ There is a level sequence that works like this:
 This means, for example, that round 20 will be level 12 for the third time 
 and round 24 will be level 4 for the fourth time.
 
+Similar to Galaga, Bosconian ["rolls over"](https://en.wikipedia.org/wiki/Integer_overflow) from round 255 to round 0. This causes the game to behave abnormally during this round . If the player is able to successfully complete round 0, the game will proceed to round 1 as if the player had just started a new game.
+
 The only pre-determined objects on each map are the player's spawn point and the bases. 
 
 There are only two spawn locations for the player:
